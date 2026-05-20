@@ -1,0 +1,12 @@
+{
+  "test_validation_mode": "subset",
+  "validation_test_files": [
+    "tests/v1/test_config.py",
+    "tests/v1/native_storage_ops/test_bitmap.py",
+    "tests/v1/cache_controller/test_messages.py",
+    "tests/v1/test_cache_policy.py",
+    "tests/cli/commands/bench/engine_bench/interactive/test_schema.py"
+  ],
+  "validation_test_file_count": 5,
+  "validation_tests_executed": 133
+}
